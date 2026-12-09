@@ -9,6 +9,13 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    .photo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem; }
+    .photo-card { background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.08); }
+    .photo-card img { width: 100%; height: 220px; object-fit: cover; display: block; }
+    .photo-card .caption { padding: 0.75rem 1rem; font-size: 0.9rem; color: #5c5c5c; }
+    .photo-card .credit { font-size: 0.8rem; color: #8b6f4e; margin-top: 0.25rem; }
+  </style>
 </head>
 <body>
   <header class="site-header">
@@ -27,7 +34,6 @@
   </header>
 
   <main>
-    <!-- Hero -->
     <section id="home" class="hero">
       <div class="hero-overlay"></div>
       <div class="container hero-content">
@@ -41,7 +47,6 @@
       </div>
     </section>
 
-    <!-- Intro -->
     <section class="intro section">
       <div class="container narrow">
         <h2>Your basecamp in the Cascades</h2>
@@ -49,24 +54,36 @@
       </div>
     </section>
 
-    <!-- Photos -->
     <section id="photos" class="section photos">
       <div class="container">
         <h2>A peek inside</h2>
-        <p class="section-lead">Photo gallery coming soon. In the meantime, imagine warm wood, soft light, and views of the surrounding forest.</p>
+        <p class="section-lead">Real photos of Sol & Pine — warm wood, soft light, and the kind of spaces that make you want to stay a while.</p>
         <div class="photo-grid">
-          <div class="photo-placeholder">Living & Gathering</div>
-          <div class="photo-placeholder">Kitchen</div>
-          <div class="photo-placeholder">Bedrooms</div>
-          <div class="photo-placeholder">Outdoor Spaces</div>
-          <div class="photo-placeholder">Details</div>
-          <div class="photo-placeholder">Around the Property</div>
+          <div class="photo-card">
+            <img src="photos/living-1.png" alt="Living room with leather sectional and fireplace" />
+            <div class="caption">Living & gathering space<br><span class="credit">Photo by Sol & Pine</span></div>
+          </div>
+          <div class="photo-card">
+            <img src="photos/living-2.png" alt="Another view of the living area" />
+            <div class="caption">Comfortable gathering area<br><span class="credit">Photo by Sol & Pine</span></div>
+          </div>
+          <div class="photo-card">
+            <img src="photos/kitchen-1.png" alt="Kitchen area" />
+            <div class="caption">Fully equipped kitchen<br><span class="credit">Photo by Sol & Pine</span></div>
+          </div>
+          <div class="photo-card">
+            <img src="photos/bedroom-primary.png" alt="Primary bedroom with king bed" />
+            <div class="caption">Primary bedroom (king bed)<br><span class="credit">Photo by Sol & Pine</span></div>
+          </div>
+          <div class="photo-card">
+            <img src="photos/bedroom-2.png" alt="Second bedroom" />
+            <div class="caption">Second bedroom<br><span class="credit">Photo by Sol & Pine</span></div>
+          </div>
         </div>
-        <p class="note">High-quality photos will be added once available. Contact us if you’d like a private preview.</p>
+        <p class="note">More photos available on the booking platforms. All images © Sol & Pine.</p>
       </div>
     </section>
 
-    <!-- Amenities -->
     <section id="amenities" class="section amenities">
       <div class="container">
         <h2>What you’ll find here</h2>
@@ -102,7 +119,6 @@
       </div>
     </section>
 
-    <!-- Things to Do -->
     <section id="things-to-do" class="section things">
       <div class="container">
         <h2>Things to do nearby</h2>
@@ -136,7 +152,6 @@
       </div>
     </section>
 
-    <!-- FAQ -->
     <section id="faq" class="section faq">
       <div class="container narrow">
         <h2>Frequently asked questions</h2>
@@ -169,7 +184,6 @@
       </div>
     </section>
 
-    <!-- Book -->
     <section id="book" class="section book">
       <div class="container narrow text-center">
         <h2>Ready to stay at Sol & Pine?</h2>
