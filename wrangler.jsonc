@@ -3,7 +3,9 @@
   "name": "sol-and-pine",
   "compatibility_date": "2026-12-09",
   "assets": {
-    "directory": ".",
-    "not_found_handling": "404-page"
-  }
+    "directory": "./",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application"
+  },
+  "main": "src/index.js"
 }
