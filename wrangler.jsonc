@@ -1,7 +1,9 @@
 {
   "name": "sol-and-pine",
+  "main": "src/index.js",
   "compatibility_date": "2026-12-09",
   "assets": {
-    "directory": "."
+    "directory": "./",
+    "binding": "ASSETS"
   }
 }
