@@ -32,7 +32,7 @@ h1, h2, h3 {
   line-height: 1.15;
 }
 
-.eyebrow, .nav-cta {
+.eyebrow {
   font-family: 'Great Vibes', cursive;
   letter-spacing: 0.02em;
 }
@@ -55,24 +55,14 @@ a:hover {
   width: min(720px, 92%);
 }
 
-/* Header with plaid */
+/* Header - original off-white */
 .site-header {
   position: sticky;
   top: 0;
   z-index: 100;
-  background: 
-    repeating-linear-gradient(90deg, 
-      #c45c3e 0px, #c45c3e 8px,
-      #d4a574 8px, #d4a574 16px,
-      #6b8e5a 16px, #6b8e5a 24px,
-      #e8c9a0 24px, #e8c9a0 32px),
-    repeating-linear-gradient(0deg,
-      rgba(196,92,62,0.35) 0px, rgba(196,92,62,0.35) 8px,
-      rgba(212,165,116,0.35) 8px, rgba(212,165,116,0.35) 16px,
-      rgba(107,142,90,0.35) 16px, rgba(107,142,90,0.35) 24px,
-      rgba(232,201,160,0.35) 24px, rgba(232,201,160,0.35) 32px);
-  background-color: #d4a574;
-  border-bottom: 4px solid #2c4a3e;
+  background: rgba(247, 244, 239, 0.95);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--sand);
 }
 
 .header-inner {
@@ -83,9 +73,8 @@ a:hover {
 }
 
 .logo img {
-  height: 52px;
+  height: 144px; /* 3x the previous 48px */
   width: auto;
-  filter: drop-shadow(0 2px 4px rgba(0,0,0,0.25));
 }
 
 .nav {
@@ -95,29 +84,27 @@ a:hover {
 }
 
 .nav a {
-  color: #2c4a3e;
-  font-weight: 700;
+  color: var(--charcoal);
+  font-weight: 500;
   font-size: 0.95rem;
   text-decoration: none;
-  text-shadow: 0 1px 0 rgba(255,255,255,0.4);
 }
 
 .nav a:hover {
-  color: #1a2e24;
+  color: var(--pine);
 }
 
 .nav-cta {
-  background: #2c4a3e;
+  background: var(--forest);
   color: var(--white) !important;
   padding: 0.5rem 1.1rem;
   border-radius: 999px;
-  text-shadow: none;
   font-family: 'Bebas Neue', sans-serif;
   letter-spacing: 0.05em;
 }
 
 .nav-cta:hover {
-  background: #1a2e24;
+  background: var(--pine);
   text-decoration: none;
 }
 
@@ -127,16 +114,16 @@ a:hover {
   border: none;
   font-size: 1.5rem;
   cursor: pointer;
-  color: #2c4a3e;
+  color: var(--forest);
 }
 
-/* Hero */
+/* Hero with plaid fabric */
 .hero {
   position: relative;
   min-height: 78vh;
   display: flex;
   align-items: center;
-  background: linear-gradient(135deg, #2c4a3e 0%, #3d6b54 50%, #5a8f6e 100%);
+  background: url('plaid-banner.jpg') center/cover no-repeat;
   color: var(--white);
   text-align: center;
   overflow: hidden;
@@ -145,7 +132,7 @@ a:hover {
 .hero-overlay {
   position: absolute;
   inset: 0;
-  background: radial-gradient(circle at 30% 40%, rgba(255,255,255,0.08), transparent 60%);
+  background: rgba(44, 74, 62, 0.55);
 }
 
 .hero-content {
@@ -258,7 +245,6 @@ a:hover {
   color: var(--muted);
 }
 
-/* Photos */
 .photo-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -273,7 +259,6 @@ a:hover {
   margin-top: 1rem;
 }
 
-/* Amenities */
 .amenities {
   background: var(--white);
 }
@@ -316,7 +301,6 @@ a:hover {
   font-weight: bold;
 }
 
-/* Things to Do */
 .todo-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -341,7 +325,6 @@ a:hover {
   font-size: 0.95rem;
 }
 
-/* FAQ */
 .faq {
   background: var(--white);
 }
@@ -383,7 +366,6 @@ a:hover {
   padding-right: 1.5rem;
 }
 
-/* Book */
 .book {
   background: linear-gradient(135deg, var(--forest), var(--pine));
   color: var(--white);
@@ -419,7 +401,6 @@ a:hover {
   text-decoration: underline;
 }
 
-/* Footer */
 .site-footer {
   background: var(--charcoal);
   color: #ccc;
@@ -434,7 +415,6 @@ a:hover {
   font-size: 0.85rem;
 }
 
-/* Responsive */
 @media (max-width: 768px) {
   .menu-toggle {
     display: block;
@@ -464,5 +444,9 @@ a:hover {
   .btn {
     width: 100%;
     max-width: 280px;
+  }
+
+  .logo img {
+    height: 90px;
   }
 }
