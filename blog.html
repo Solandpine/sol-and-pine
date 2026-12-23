@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog | Sol + Pine</title>
+  <meta name="description" content="Guest guides and tips for staying at Sol + Pine and enjoying Suncadia." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Great+Vibes&display=swap" rel="stylesheet" />
+  <style>
+    .blog-list { max-width: 720px; margin: 0 auto; }
+    .blog-post { background: white; padding: 1.75rem; border-radius: 12px; margin-bottom: 1.5rem; box-shadow: 0 4px 20px rgba(0,0,0,0.08); }
+    .blog-post h2 { margin-bottom: 0.4rem; font-size: 1.8rem; }
+    .blog-post .date { color: #8b6f4e; font-size: 0.9rem; margin-bottom: 0.75rem; }
+    .blog-post p { color: #5c5c5c; margin-bottom: 1rem; }
+    .blog-post a { font-weight: 600; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div></div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="index.html#photos">Photos</a>
+        <a href="index.html#tour">Tour</a>
+        <a href="index.html#amenities">Amenities</a>
+        <a href="index.html#things-to-do">Things to Do</a>
+        <a href="blog.html">Blog</a>
+        <a href="index.html#faq">FAQ</a>
+        <a href="index.html#book" class="nav-cta">Book Now</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h1 style="text-align:center; margin-bottom:0.5rem;">Sol + Pine Blog</h1>
+        <p class="section-lead">Guest guides, seasonal tips, and ideas for making the most of your stay at Sol + Pine and Suncadia.</p>
+
+        <div class="blog-list">
+          <article class="blog-post">
+            <div class="date">December 23, 2026</div>
+            <h2><a href="blog/holidays-at-suncadia.html">Holidays at Suncadia</a></h2>
+            <p>Winterfest, the Christmas market, holiday drone show, visits with Santa, ice skating, the heated pool, and elf deliveries right to your house.</p>
+            <a href="blog/holidays-at-suncadia.html">Read more →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Sol + Pine · Cle Elum, Washington</p>
+      <p class="footer-note">This is a companion marketing site. Bookings are handled exclusively through Airbnb and Suncadia.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const toggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.nav');
+    toggle?.addEventListener('click', () => nav.classList.toggle('open'));
+  </script>
+</body>
+</html>

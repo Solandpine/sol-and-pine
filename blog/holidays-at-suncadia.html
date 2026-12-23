@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Holidays at Suncadia | Sol + Pine Blog</title>
+  <meta name="description" content="Winterfest, Christmas market, drone show, Santa visits, ice skating, heated pool, and elf deliveries at Suncadia." />
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Great+Vibes&display=swap" rel="stylesheet" />
+  <style>
+    .post { max-width: 720px; margin: 0 auto; background: white; padding: 2.5rem 2rem; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); }
+    .post h1 { margin-bottom: 0.4rem; }
+    .post .date { color: #8b6f4e; margin-bottom: 1.5rem; }
+    .post p, .post li { margin-bottom: 0.9rem; line-height: 1.65; color: #3a3a3a; }
+    .post ul { margin-left: 1.4rem; margin-bottom: 1.2rem; }
+    .back { display: inline-block; margin-bottom: 1.5rem; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div></div>
+      <nav class="nav">
+        <a href="../index.html">Home</a>
+        <a href="../index.html#photos">Photos</a>
+        <a href="../index.html#tour">Tour</a>
+        <a href="../index.html#amenities">Amenities</a>
+        <a href="../index.html#things-to-do">Things to Do</a>
+        <a href="../blog.html">Blog</a>
+        <a href="../index.html#faq">FAQ</a>
+        <a href="../index.html#book" class="nav-cta">Book Now</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <a href="../blog.html" class="back">← Back to Blog</a>
+        <article class="post">
+          <h1>Holidays at Suncadia</h1>
+          <div class="date">December 23, 2026</div>
+
+          <p>The holiday season at Suncadia is one of the most magical times to stay at Sol + Pine. Between the resort’s Winterfest celebrations and the quiet comfort of a mountain home, it’s easy to settle into the spirit of the season.</p>
+
+          <p>Here are some of the highlights guests look forward to each year:</p>
+
+          <ul>
+            <li><strong>Winterfest</strong> — Suncadia’s signature holiday celebration. See the full lineup of experiences on the official page: <a href="https://suncadia.com/winterfest-2026-experiences/" target="_blank" rel="noopener">Winterfest 2026 Experiences</a>.</li>
+            <li><strong>Christmas Market</strong> — Browse seasonal goods, treats, and gifts in a festive outdoor setting.</li>
+            <li><strong>Holiday Drone Show</strong> — A nighttime light display that fills the sky above the resort.</li>
+            <li><strong>Visits with Santa</strong> — Photo opportunities and greetings with Santa for the kids (and the kids at heart).</li>
+            <li><strong>Ice Skating</strong> — Glide on the outdoor rink while the mountain air keeps things crisp.</li>
+            <li><strong>Heated Pool</strong> — Take a warm dip even when the temperatures drop outside.</li>
+            <li><strong>Elf Deliveries</strong> — Kids get a surprise visit from one of Santa’s cheerful elves, delivered right to your house. It’s a favorite tradition for families staying in the vacation homes.</li>
+          </ul>
+
+          <p>Staying at Sol + Pine means you’re steps from the trails and a short drive (or walk) from most of the resort activity. After a day of holiday events you can come back to the gas fireplace, hot cocoa, and the easy pace of a mountain cabin.</p>
+
+          <p>Ready to plan your holiday stay? <a href="https://www.airbnb.com/rooms/1673445940672698135" target="_blank" rel="noopener">Book on Airbnb</a> or <a href="https://suncadia.com/stay/accommodations/vacation-rentals/vacation-rental-search/?unitID=133804" target="_blank" rel="noopener">book through Suncadia</a>.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Sol + Pine · Cle Elum, Washington</p>
+      <p class="footer-note">This is a companion marketing site. Bookings are handled exclusively through Airbnb and Suncadia.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const toggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.nav');
+    toggle?.addEventListener('click', () => nav.classList.toggle('open'));
+  </script>
+</body>
+</html>
